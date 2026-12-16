@@ -1,16 +1,99 @@
-## Hi there 👋, I'm Hataluli Randima
-**A Software Engineer**
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Hataluli Randima: Software Engineer, Open Source Developer, Elixir and BEAM enthusiast">
+</p>
 
+<p align="center">
+  <strong>Software Engineer · Open Source Developer · Elixir &amp; BEAM Enthusiast</strong><br>
+  South Africa
+</p>
 
-- 🔭 I’m currently working on applymate
+I build Elixir libraries that make production systems easier to see into and harder to get wrong.
+Most of my open-source work comes back to two questions: *what is this application actually doing?*
+and *what must never leave it?*
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Erlang](https://img.shields.io/badge/Erlang-white.svg?style=for-the-badge&logo=erlang&logoColor=a90533) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Alpine.js](https://img.shields.io/badge/alpinejs-white.svg?style=for-the-badge&logo=alpinedotjs&logoColor=%238BC0D0) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Phoenix Framework](https://img.shields.io/badge/phoenixframework-%23FD4F00.svg?style=for-the-badge&logo=phoenixframework&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FFFFFF?&style=for-the-badge&logo=opentelemetry&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Vagrant](https://img.shields.io/badge/vagrant-%231563FF.svg?style=for-the-badge&logo=vagrant&logoColor=white)
+## About
 
+I work mainly with Elixir, Phoenix and OTP. I maintain three packages on Hex.pm, each written for a
+problem that usually shows up only in production: a failed request that nobody can reconstruct,
+a CSV export that drains the database connection pool, an audit log that quietly stores passwords.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I care most about the parts of a library that don't show in a demo. I want it to say what it cannot
+see, to fail loudly rather than return partial results, to keep sensitive data out by default, and to
+document its own limitations.
 
- 
+## Engineering interests
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Observability on the BEAM**: telemetry, per-request diagnostics, query analysis
+- **Application security**: redaction, safe defaults, keeping secrets out of logs and exports
+- **Distributed systems**: OTP supervision, Presence and PubSub across clustered nodes
+- **Database engineering**: PostgreSQL, Ecto, transactional guarantees, connection-pool behaviour
+- **Developer productivity**: tools and CI checks that catch problems before they reach production
+
+## Stack
+
+- **Primary:** Elixir · Erlang/OTP · Phoenix · LiveView · Ecto · Oban
+- **Data:** PostgreSQL
+- **Infrastructure:** Docker · Linux · GitHub Actions
+- **Also:** Python · JavaScript · Java · C#
+
+## Open source
+
+### Published on [Hex.pm](https://hex.pm/users/hatalulirandima)
+
+**[TraceGuard](https://github.com/HataluliRandima/trace_guard)** &nbsp;
+[![trace_guard on Hex.pm](https://img.shields.io/hexpm/v/trace_guard?style=flat-square&label=hex&color=10b981&labelColor=161b22)](https://hex.pm/packages/trace_guard)<br>
+Redacted diagnostic reports for failed Phoenix requests. It ties Phoenix and Ecto telemetry to the
+request that caused it (by process, never by timing), keeps only failures, and redacts sensitive keys
+before the report leaves the request process. It runs as a library inside your app, with no agent and no external service.
+[Docs](https://hexdocs.pm/trace_guard)
+
+**[BeamExport](https://github.com/HataluliRandima/beam_export)** &nbsp;
+[![beam_export on Hex.pm](https://img.shields.io/hexpm/v/beam_export?style=flat-square&label=hex&color=10b981&labelColor=161b22)](https://hex.pm/packages/beam_export)<br>
+Memory-bounded CSV exports from Ecto queries or any enumerable, to files, iodata and Plug downloads.
+HTTP downloads are staged on disk, so the database connection returns to the pool before a slow
+client starts reading. File writes are atomic, and an export that doesn't finish returns an error
+instead of a shorter file.
+[Docs](https://hexdocs.pm/beam_export)
+
+**[AuditTrailEx](https://github.com/HataluliRandima/audit)** &nbsp;
+[![audit_trail_ex on Hex.pm](https://img.shields.io/hexpm/v/audit_trail_ex?style=flat-square&label=hex&color=10b981&labelColor=161b22)](https://hex.pm/packages/audit_trail_ex)<br>
+Transaction-safe audit logging for Ecto. Audit events commit in the same transaction as the change,
+updates store field-level diffs rather than full snapshots, and excluded or redacted fields never
+reach the log. It integrates with `Ecto.Multi` and records actors such as users, API keys and
+background workers.
+[Docs](https://hexdocs.pm/audit_trail_ex)
+
+### In development
+
+- **[LiveCollab](https://github.com/HataluliRandima/live_collab)**: multiplayer UI for Phoenix
+  LiveView (presence, advisory field locks, live cursors, presenter scroll-following), built only on
+  `Phoenix.Presence`, PubSub and LiveView hooks, with no Redis or external broker. *Pre-1.0.*
+- **[Sightline](https://github.com/HataluliRandima/sightline)**: a dev-only Phoenix toolbar that
+  shows the Ecto queries behind every LiveView event and points to the line causing an N+1, plus
+  ExUnit assertions such as `refute_n_plus_one`. *Beta.*
+- **[TeleScope](https://github.com/HataluliRandima/tele_scope)**: finds and checks the `:telemetry`
+  events an Elixir or Erlang app and its dependencies can emit, using static analysis of compiled
+  `.beam` files and an opt-in runtime capture, and flags handlers and metrics that reference events
+  that don't exist. *Release candidate.*
+
+## GitHub activity
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=HataluliRandima&show_icons=true&hide_border=true&hide_rank=true&hide=issues,contribs&bg_color=00000000&title_color=10b981&icon_color=10b981&text_color=8b949e" alt="GitHub statistics for HataluliRandima">
+  <img height="150" src="https://streak-stats.demolab.com?user=HataluliRandima&hide_border=true&background=00000000&ring=10b981&fire=10b981&currStreakNum=10b981&currStreakLabel=10b981&sideNums=8b949e&sideLabels=8b949e&dates=6e7681&stroke=30363d" alt="GitHub contribution streak for HataluliRandima">
+</p>
+
+## Currently exploring
+
+- Python for AI and machine-learning work alongside the BEAM
+- Running clustered BEAM applications on Kubernetes
+- Distributed consistency: what Presence and PubSub guarantee across nodes, and what they don't
+- Secure-by-default library design and static analysis for Phoenix applications
+
+## Elsewhere
+
+[Website](https://hatalulirandima.co.za/) ·
+[LinkedIn](https://www.linkedin.com/in/hataluli-randima-496824226) ·
+[Hex.pm](https://hex.pm/users/hatalulirandima) ·
+[Elixir Forum](https://elixirforum.com/u/HataluliRandima) ·
+[Writing: Audit logging in Phoenix without leaking passwords](https://medium.com/@hataluli.randima/audit-logging-in-phoenix-without-leaking-passwords-c8d3876aca9a)
