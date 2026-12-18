@@ -13,7 +13,7 @@ and *what must never leave it?*
 
 ## About
 
-I work mainly with Elixir, Phoenix and OTP. I maintain three packages on Hex.pm, each written for a
+I work mainly with Elixir, Phoenix and OTP. I maintain four packages on Hex.pm, each written for a
 problem that usually shows up only in production: a failed request that nobody can reconstruct,
 a CSV export that drains the database connection pool, an audit log that quietly stores passwords.
 
@@ -63,6 +63,13 @@ reach the log. It integrates with `Ecto.Multi` and records actors such as users,
 background workers.
 [Docs](https://hexdocs.pm/audit_trail_ex)
 
+**[TeleScope](https://github.com/HataluliRandima/tele_scope)** &nbsp;
+[![tele_scope on Hex.pm](https://img.shields.io/hexpm/v/tele_scope?style=flat-square&label=hex&color=10b981&labelColor=161b22)](https://hex.pm/packages/tele_scope)<br>
+Finds and checks the `:telemetry` events an Elixir or Erlang app and its dependencies can emit, using
+static analysis of compiled `.beam` files and an opt-in runtime capture, and flags handlers and
+metrics that reference events that don't exist.
+[Docs](https://hexdocs.pm/tele_scope)
+
 ### In development
 
 - **[LiveCollab](https://github.com/HataluliRandima/live_collab)**: multiplayer UI for Phoenix
@@ -71,10 +78,6 @@ background workers.
 - **[Sightline](https://github.com/HataluliRandima/sightline)**: a dev-only Phoenix toolbar that
   shows the Ecto queries behind every LiveView event and points to the line causing an N+1, plus
   ExUnit assertions such as `refute_n_plus_one`. *Beta.*
-- **[TeleScope](https://github.com/HataluliRandima/tele_scope)**: finds and checks the `:telemetry`
-  events an Elixir or Erlang app and its dependencies can emit, using static analysis of compiled
-  `.beam` files and an opt-in runtime capture, and flags handlers and metrics that reference events
-  that don't exist. *Release candidate.*
 
 ## GitHub activity
 
